@@ -1,4 +1,4 @@
-# 🐕 Dog API
+# Dog API
 
 A RESTful API built with **Django REST Framework** for managing dogs and dog breeds. It supports full CRUD operations, a relational data model (each dog belongs to a breed), and the DRF browsable API for easy testing.
 
