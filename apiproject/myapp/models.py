@@ -11,7 +11,7 @@ class Breed(models.Model):
     sheddingamount = models.IntegerField(choices=options.OPTIONS_1_TO_5);
     exerciseneeds = models.IntegerField(choices=options.OPTIONS_1_TO_5);
 
-    def str(self):
+    def __str__(self):
         return self.name
 
 class Dog(models.Model):
@@ -23,5 +23,5 @@ class Dog(models.Model):
     favoritefood = models.CharField(max_length=100)
     favoritetoy = models.CharField(max_length=30) 
 
-    def str(self):
+    def __str__(self):
         return self.name
